@@ -1945,6 +1945,12 @@
   },
   {
     "game_type": "p3",
+    "issue": "2026324",
+    "draw_date": "2026-12-04",
+    "number": "322"
+  },
+  {
+    "game_type": "p3",
     "issue": "2026323",
     "draw_date": "2026-12-03",
     "number": "527"
