@@ -1,6 +1,6 @@
 {
-  "version": "1.7.6",
-  "apk_url": "https://github.com/luochenan/lottery-data/releases/download/v1.7.6/lottery_filter_v1.7.6.apk",
-  "notes": "修复清空按钮连点失效、每日建议刷新不生效",
+  "version": "1.8.0",
+  "apk_url": "https://github.com/luochenan/lottery-data/releases/download/v1.8.0/lottery_filter_v1.8.0.apk",
+  "notes": "修复切换页面后内容空白的问题",
   "mandatory": false
 }
