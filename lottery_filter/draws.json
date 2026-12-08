@@ -1963,6 +1963,12 @@
   },
   {
     "game_type": "p3",
+    "issue": "2026327",
+    "draw_date": "2026-12-07",
+    "number": "970"
+  },
+  {
+    "game_type": "p3",
     "issue": "2026326",
     "draw_date": "2026-12-06",
     "number": "215"
