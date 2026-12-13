@@ -49,6 +49,33 @@
       "kill_spans": [],
       "danma": [],
       "note": "此内容更新于12月3日"
+    },
+    "p3": {
+      "sums": [
+        10,
+        13,
+        14,
+        15,
+        16,
+        18,
+        19,
+        24
+      ],
+      "positions": {
+        "h": [
+          0,
+          1,
+          2,
+          4,
+          5,
+          8
+        ],
+        "t": [],
+        "o": []
+      },
+      "kill_spans": [],
+      "danma": [],
+      "note": "号码范围选择为复式，此内容更新于12月13日"
     }
   },
   "download_url": "https://github.com/luochenan/lottery-data/releases/download/v1.8.6/lottery_filter_v1.8.6.apk"
