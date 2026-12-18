@@ -18,7 +18,7 @@
         16,
         17,
         19,
-        22
+        24
       ],
       "positions": {
         "h": [
@@ -48,49 +48,49 @@
       },
       "kill_spans": [],
       "danma": [],
-      "note": "此数据由系统根据分析填写仅供参考，更新于12月17日"
+      "note": "此数据由系统根据分析填写仅供参考，更新于12月18日"
     },
     "p3": {
       "sums": [
-        1,
+        0,
         9,
         10,
         11,
+        13,
         14,
-        15,
         16,
-        23
+        27
       ],
       "positions": {
         "h": [
           0,
           1,
           2,
-          3,
+          4,
           5,
           9
         ],
         "t": [
-          0,
           2,
           3,
+          4,
           5,
           6,
           9
         ],
         "o": [
           0,
+          1,
           2,
           3,
           5,
-          6,
-          8
+          6
         ]
       },
       "kill_spans": [],
       "danma": [],
-      "note": "此数据由系统根据分析填写仅供参考，更新于12月17日"
+      "note": "此数据由系统根据分析填写仅供参考，更新于12月18日"
     }
   },
-  "download_url": "https://github.com/luochenan/lottery-data/releases/download/v1.8.7/lottery_filter_v1.8.7.apk"
+  "download_url": "https://github.com/luochenan/lottery-data/releases/download/v1.8.8/lottery_filter_v1.8.8.apk"
 }
