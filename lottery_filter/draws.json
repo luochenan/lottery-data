@@ -1,6 +1,12 @@
 [
   {
     "game_type": "3d",
+    "issue": "2026339",
+    "draw_date": "2026-12-19",
+    "number": "049"
+  },
+  {
+    "game_type": "3d",
     "issue": "2026338",
     "draw_date": "2026-12-18",
     "number": "295"
@@ -2026,6 +2032,12 @@
     "issue": "2026001",
     "draw_date": "2026-01-01",
     "number": "298"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026339",
+    "draw_date": "2026-12-19",
+    "number": "965"
   },
   {
     "game_type": "p3",
