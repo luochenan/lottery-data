@@ -1,6 +1,6 @@
 {
-  "version": "1.9.0",
-  "apk_url": "https://github.com/luochenan/lottery-data/releases/download/v1.9.0/lottery_filter_v1.9.0.apk",
-  "notes": "新增精选功能！优化了精选选号、每日筛选建议的系统分析建议！",
+  "version": "1.9.1",
+  "apk_url": "https://github.com/luochenan/lottery-data/releases/download/v1.9.1/lottery_filter_v1.9.1.apk",
+  "notes": "新增精选功能！优化了一些界面显示！",
   "mandatory": false
 }
