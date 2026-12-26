@@ -1,6 +1,18 @@
 [
   {
     "game_type": "3d",
+    "issue": "2026345",
+    "draw_date": "2026-12-25",
+    "number": "353"
+  },
+  {
+    "game_type": "3d",
+    "issue": "2026344",
+    "draw_date": "2026-12-24",
+    "number": "952"
+  },
+  {
+    "game_type": "3d",
     "issue": "2026343",
     "draw_date": "2026-12-23",
     "number": "427"
@@ -2056,6 +2068,24 @@
     "issue": "2026001",
     "draw_date": "2026-01-01",
     "number": "298"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026345",
+    "draw_date": "2026-12-25",
+    "number": "204"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026344",
+    "draw_date": "2026-12-24",
+    "number": "341"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026343",
+    "draw_date": "2026-12-23",
+    "number": "637"
   },
   {
     "game_type": "p3",
