@@ -1,6 +1,18 @@
 [
   {
     "game_type": "3d",
+    "issue": "2026348",
+    "draw_date": "2026-12-28",
+    "number": "391"
+  },
+  {
+    "game_type": "3d",
+    "issue": "2026347",
+    "draw_date": "2026-12-27",
+    "number": "333"
+  },
+  {
+    "game_type": "3d",
     "issue": "2026346",
     "draw_date": "2026-12-26",
     "number": "824"
