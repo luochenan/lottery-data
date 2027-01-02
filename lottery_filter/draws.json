@@ -1,6 +1,12 @@
 [
   {
     "game_type": "3d",
+    "issue": "2026351",
+    "draw_date": "2026-12-31",
+    "number": "032"
+  },
+  {
+    "game_type": "3d",
     "issue": "2026350",
     "draw_date": "2026-12-30",
     "number": "093"
@@ -2088,10 +2094,34 @@
     "number": "601"
   },
   {
-    "game_type": "3d",
-    "issue": "2026002",
-    "draw_date": "2026-01-02",
-    "number": "520"
+    "game_type": "p3",
+    "issue": "2026351",
+    "draw_date": "2026-12-31",
+    "number": "428"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026350",
+    "draw_date": "2026-12-30",
+    "number": "574"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026349",
+    "draw_date": "2026-12-29",
+    "number": "335"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026348",
+    "draw_date": "2026-12-28",
+    "number": "598"
+  },
+  {
+    "game_type": "p3",
+    "issue": "2026347",
+    "draw_date": "2026-12-27",
+    "number": "755"
   },
   {
     "game_type": "p3",
@@ -4156,11 +4186,5 @@
     "issue": "2026003",
     "draw_date": "2026-01-03",
     "number": "601"
-  },
-  {
-    "game_type": "p3",
-    "issue": "2026002",
-    "draw_date": "2026-01-02",
-    "number": "520"
   }
 ]
